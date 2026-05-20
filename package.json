@@ -1,0 +1,14 @@
+{
+  "name": "salsabeelscents-cypress",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "cypress:open": "cypress open",
+    "cypress:run": "cypress run",
+    "test": "npm run cypress:run"
+  },
+  "devDependencies": {
+    "cypress": "^12.13.0",
+    "@cypress/visual-regression": "^1.0.4"
+  }
+}
