@@ -7,6 +7,10 @@ describe("Cypress Studio Test - Salsabeel Scents", () => {
 
   it("User browses products and opens cart (Studio flow)", () => {
 
+    /* ==== Test Created with Cypress Studio ==== */
+    /* Record more steps: Cypress Open → this test → "Add Commands to Test" */
+    /* ==== Cypress Studio ==== */
+
     // =========================
     // HOME PAGE ASSERTIONS
     // =========================

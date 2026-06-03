@@ -5,10 +5,15 @@
   "scripts": {
     "cypress:open": "cypress open",
     "cypress:run": "cypress run",
-    "test": "npm run cypress:run"
+    "cypress:record": "cypress run --record --key %CYPRESS_RECORD_KEY%",
+    "test": "npm run cypress:run",
+    "fixtures:excel": "node scripts/create-excel-fixture.js",
+    "postinstall": "node scripts/create-excel-fixture.js"
   },
   "devDependencies": {
     "cypress": "^12.13.0",
-    "@cypress/visual-regression": "^1.0.4"
+    "cypress-image-snapshot": "^4.0.1",
+    "papaparse": "^5.4.1",
+    "xlsx": "^0.18.5"
   }
 }

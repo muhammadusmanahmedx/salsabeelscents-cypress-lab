@@ -33,8 +33,8 @@ describe("API Mock Tests - Salsabeel Scents (cy.intercept)", () => {
     cy.wait("@mockProducts");
     cy.wait("@mockCategories");
 
-    // UI assertions from mock data
-   
+    cy.contains("Mock Perfume 1", { timeout: 10000 }).should("be.visible");
+    cy.contains("Mock Perfume 2").should("be.visible");
   });
 
 });

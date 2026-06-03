@@ -1,0 +1,4 @@
+[
+  { "firstName": "Jane", "lastName": "Smith", "email": "jane@test.com", "color": "red" },
+  { "firstName": "John", "lastName": "Doe", "email": "john@test.com", "color": "green" }
+]
